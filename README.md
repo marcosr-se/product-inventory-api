@@ -1,4 +1,4 @@
-# Product Inventory API
+# `>inventory_`
 
 ![Product Inventory API](docs/cover.png)
 
@@ -30,3 +30,7 @@ Then open http://localhost:8080.
 - Data is kept in memory (a `HashMap` in the repository), so it resets every time the app restarts.
 - I wrote the Java/Spring code myself, with AI as a helper; the front end was mostly AI-generated.
 - Next steps I'd like to add: a real database (JPA + PostgreSQL), input validation, proper HTTP error responses and tests.
+
+---
+
+Made by [`>mr_`](https://github.com/marcosr-se)
